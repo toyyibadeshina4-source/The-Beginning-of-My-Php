@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  color:black;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #3b2f2f;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.nav a:hover {
+  color: #f4c2c2;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background-color: green;
+   background-image:url(chicken1.png);
+   background-repeat:no-repeat;
+   background-size:cover;
+   background-position: center;
+   height:300px;
+
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+ 
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color:yellow;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #3b2f2f;
+  color: yellow;
+  border: none;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: #5a3f3f;
+}
+
+/* Menu Section */
+.menu {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.item {
+  background-color: orange;;
+  width: 230px;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* About Section */
+.about {
+  background-color: orange;
+  padding: 50px 20px;
+  text-align: center;
+}
+p {
+    margin-block-start: 2rem;;
+    color:black;
+}
+
+/* Footer */
+.footer {
+  background-color: #3b2f2f;
+  color: green;
+  text-align: center;
+  padding: 15px;
+}
+.flex {
+    display:block;
+    max-width:100%;
+    height:auto;
+    margin:0 auto;
+
+}
+
+
+
+/* ===============================
+   INGREDIENTS PAGE ONLY
+   Namespace: lux-ingredients-
+   =============================== */
+
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #121212;
+  color: #eaeaea;
+}
+
+/* Header */
+.lux-ingredients-header {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: linear-gradient(180deg, #0f0f0f, #1a1a1a);
+  background-image: url(chicken2.jpg);
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size: cover;
+}
+
+.lux-ingredients-header h1 {
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.lux-brand {
+  display: block;
+  font-size: 0.9rem;
+  letter-spacing: 4px;
+  color: #c9a24d;
+  margin-top: 0.5rem;
+}
+
+.lux-ingredients-intro {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.05rem;
+  padding-block-start: 7rem;
+  color:white;
+  text-shadow:2px 2px 4px rgba(0,0,0,0.7);
+}
+
+/* Main Section */
+.lux-ingredients-main {
+  padding: 4rem 1.5rem;
+}
+
+.lux-ingredients-list {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+/* Ingredient Card */
+.lux-ingredient-item {
+  background-color: #1e1e1e;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.lux-ingredient-item:hover {
+  transform: translateY(-6px);
+  border-color: #c9a24d;
+}
+
+.lux-ingredient-item h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #c9a24d;
+}
+
+.lux-ingredient-item p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #d0d0d0;
+}
+
+/* Status */
+.lux-status {
+  display: inline-block;
+  margin-top: 1.2rem;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.lux-status.available {
+  background-color: #1f7a4d;
+}
+
+.lux-status.low {
+  background-color: #8c2f2f;
+}
+
+.lux-status.sufficient {
+  background-color: #8c7a2f;
+  color: #111;
+}
+
+/* Footer */
+.lux-ingredients-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: white;
+  font-size: 0.85rem;
+  color: #999;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .lux-ingredients-header h1 {
+    font-size: 1.9rem;
+  }
+}
+
+
+
